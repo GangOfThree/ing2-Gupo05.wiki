@@ -15,4 +15,4 @@ El administrador podrá ver la subastas y comentarios,  pueden poner productos e
 <b>Christian Bracco</b>: Líder del proyecto, scrum master actual, programador, diseñador.<br>
 <b>Cristian Alvarado</b>: Responsable de la bd, tester o probador.<br>
 <b>Lucas Cuevas</b>: Diseñador, programador.<br>
-<img src="https://lh5.googleusercontent.com/vJQU4uJ1kb4xvWOFsfQhvye2JpUBVTVVbxkE1iNgPHnkiGf0aT7Jjr-mps0oroqeZbUwb8i7XqLYMuM=w1342-h547">
+<img src="http://i58.tinypic.com/10ydw0k.jpg" border="1" alt="logo">
