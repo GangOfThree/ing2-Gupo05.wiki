@@ -1,11 +1,11 @@
-<h1>Reuniones presenciales</h1>
+<h2>Reuniones presenciales</h2>
 <b>Viernes 20/03/2015</b><br>
 -Entrevista con el cliente.<br>
 
 <b>Viernes 27/03/2015</b><br>
 -Segunda entrevista y primera revision de SRS.<br>
 
-<h1>Reuniones virtuales</h1>
+<h2>Reuniones virtuales</h2>
 <b>martes 24/03/2015</b><br>
 -Reunir los datos de la entrevista y planterlos como requerimientos del sistema.<br>
 
