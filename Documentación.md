@@ -2,8 +2,8 @@ En esta página se encuentran los documentos de la entrevista presencial que se 
 
 # Entrevista
 
-https://www.dropbox.com/s/uues5pn57ibcp9y/Entrevistaarmada2-4.doc.docx.docx?dl=0
+<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Entrevista%20Bestnid%20SSO%2002-04-2015.docx?raw=true>Entrevista</a>
 
 # Especificación de requerimientos 
 
-https://www.dropbox.com/s/van1i5sqdn8v7u3/Std830-2015.doc.docx?dl=0
+<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Bestnid%20SSO-Std830-2015.docx?raw=true>Documento de especificacion de requerimientos</a>
