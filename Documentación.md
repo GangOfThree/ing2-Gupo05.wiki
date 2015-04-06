@@ -1,9 +1,9 @@
-En esta página se encuentran los documentos de la entrevista presencial que se realizó con el cliente, y el documento SRS que contiene las especificaciones de requerimientos del sistema SSO.
+En esta página se encuentran los documentos que el proceso de desarrollo va generando, a medida estos se vayan completando los estaremos publicando en esta sección y en la carpeta <a/ href=https://github.com/GangOfThree/ing2-Gupo05/tree/master/Documentaci%C3%B3n>Documentación</a> en la rama Master del repositorio.
 
 # Entrevista
 
-<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Entrevista%20Bestnid%20SSO%2002-04-2015.docx?raw=true>Entrevista</a>
+<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Entrevista%20Bestnid%20SSO%2002-04-2015.docx?raw=true>Entrevista realizada al cliente</a>
 
 # Especificación de requerimientos 
 
-<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Bestnid%20SSO-Std830-2015.docx?raw=true>Documento de especificacion de requerimientos</a>
+<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Bestnid%20SSO-Std830-2015.docx?raw=true>Documento de Especificacion de Requerimientos(SRS)</a>
