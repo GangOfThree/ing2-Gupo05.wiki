@@ -7,3 +7,7 @@ En esta página se encuentran los documentos que el proceso de desarrollo va gen
 # Especificación de requerimientos 
 
 <a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Bestnid%20SSO-Std830-2015.docx?raw=true>Documento de Especificacion de Requerimientos(SRS)</a>
+
+# Diagrama Entidad Relacion(DER)
+
+<a href=https://github.com/GangOfThree/ing2-Gupo05/raw/master/Documentaci%C3%B3n/Bestnid%20SSO%20DER.pdf>Diagrama Entidad Relacion</a>
