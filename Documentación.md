@@ -11,3 +11,6 @@ En esta página se encuentran los documentos que el proceso de desarrollo va gen
 # Diagrama Entidad Relacion(DER)
 
 <a href=https://github.com/GangOfThree/ing2-Gupo05/raw/master/Documentaci%C3%B3n/Bestnid%20SSO%20DER.pdf>Diagrama Entidad Relacion</a>
+
+# Pland de Gestión de Proyecto(PGP)
+<a href=https://github.com/GangOfThree/ing2-Gupo05/raw/master/Documentaci%C3%B3n/PGP-Bestnid-SSO.docx>PGP Bestnid SSO</a>
