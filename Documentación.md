@@ -21,4 +21,4 @@ En esta página se encuentran los documentos que el proceso de desarrollo va gen
 
 # Gestion de Riesgos
 
-<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Riesgos-BestnidSSO.docx>Gestion de Riesgos</a>
+<a hrefhttps://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Riesgos-BestnidSSO.docx?raw=true>Gestion de Riesgos</a>
