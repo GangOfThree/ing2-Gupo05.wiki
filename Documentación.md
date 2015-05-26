@@ -17,7 +17,7 @@ En esta página se encuentran los documentos que el proceso de desarrollo va gen
 
 # Diseño de Interfaz
 
-<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Dise%C3%B1o%20de%20Interfaces-BestnidSSO.docx>Diseño de Interfaz</a>
+<a href=https://github.com/GangOfThree/ing2-Gupo05/blob/master/Documentaci%C3%B3n/Dise%C3%B1o%20de%20Interfaces-BestnidSSO.docx?raw=true>Diseño de Interfaz</a>
 
 # Gestion de Riesgos
 
